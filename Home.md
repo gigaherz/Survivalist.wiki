@@ -10,7 +10,7 @@ The first surprise for a long-time Minecraft player, will be that you can't just
 
 Or maybe, your first instinct is to get a crafting grid by turning one Log into planks... except that won't work anymore. You have to first create a chopping block, then place a log on it, and then chop, chop, chop.... click repeatedly, you can't just leave the mouse button down (not yet implemented). Note however, that your hands are not that good at chopping, so you will want to get some sort of Axe as soon as possible. The better the axe, the more effective chopping will be.
 
-So, you finally got your crafting grid. You made yourself some wooden tools, and tried to get some cobblestone, yes? Then you have discovered that it's not so easy. Cobblestone is not free anymore. You will have to find a lake, and get some clay from it, so that you can combine 8 rocks into one block of cobblestone.
+So, you finally got your crafting grid. You made yourself some wooden tools, and tried to get some cobblestone, right? Then you have discovered that it's not so easy. Cobblestone is not free anymore. You will have to find a lake, and get some clay from it, so that you can combine 8 rocks into one block of cobblestone.
 
 ## Early defense
 If you happen to have some torches around, and you encounter an enemy with no weapon at hand, why don't you try sticking it into their eyes? Chances are it will break, but you'll at least have the mob scrambling around in flames.... be careful with that.
