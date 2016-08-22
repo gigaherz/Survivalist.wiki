@@ -19,7 +19,17 @@ If you happen to have some torches around, and you encounter an enemy with no we
 Your next step will be to find some iron, as usual, except iron ore now drops a bunch of ore rocks. As soon as you put them on the furnace, you'll realize they turn into nuggets, rather than full ingots. Don't worry you can craft them into ingots later, you'll just need to mine a bit more than usual.
 
 ## Food and Armor
-By this point, you may be wondering how long it will take for you to craft a full iron set. The good news is, you don't need to! You can use 4 iron nuggets in a diamond shape to craft a piece of chain-mail. Then you can use those pieces of chain-mail to make chain armor.
+By this point, you may be wondering how long it will take for you to craft a full iron set. The good news is, you don't need to! You can use 4 iron nuggets in a diamond shape to craft a piece of chain-mail. Then you can use those pieces of chain-mail in the usual shapes to make chain armor.
+
+```
++--+--+--+
+|  |IN|  |
++--+--+--+
+|IN|  |IN|
++--+--+--+
+|  |IN|  |
++--+--+--+ where IN=Iron nugget
+```
 
 If that feels too slow, you can explore the field instead. Go prancing around until you find some cows, and slaughter them into leather and beef. Don't craft yourself leather armor just yet! That's really raw hide you have there! You'll want to tan it into proper leather first, using the Drying Rack. And while you are at it, you may want to put some cooked beef in it to make jerky. If you try to dry it raw, it will spoil before it's done! Not that it matters, since you can actually turn spoiled meat into jerky too. Jerky isn't too nutritious, but it will keep you distracted for a bit.
 
